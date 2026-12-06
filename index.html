@@ -2,200 +2,182 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#fff7f8">
-  <meta name="description" content="A little garden of birthday wishes for Alleysha.">
-  <title>For Alleysha, with love ♡</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f8edf0">
+  <title>For Alle ♡</title>
   <style>
-    :root{--ink:#654754;--muted:#987985;--rose:#bd6d89;--rose2:#e5a8bc;--blush:#f8e4ea;--paper:#fffaf9;--line:#efd8df;--white:#fff}
-    *{box-sizing:border-box}html{scroll-behavior:smooth}
-    body{margin:0;background:var(--paper);color:var(--ink);font-family:"DM Sans",sans-serif;overflow-x:hidden}
-    button,input,textarea{font:inherit}button{cursor:pointer}
-    .hero{min-height:100svh;display:grid;place-items:center;text-align:center;padding:75px 22px 90px;position:relative;isolation:isolate;overflow:hidden;background:radial-gradient(ellipse at 50% 20%,#fff 0,transparent 48%),linear-gradient(145deg,#fff9fa 0%,#f8e2e9 54%,#fff8f5 100%)}
-    .hero:before,.hero:after{content:"";position:absolute;border:1px solid #d99caf55;border-radius:50%;z-index:-1}
-    .hero:before{width:560px;height:560px;top:-370px;left:-190px}.hero:after{width:620px;height:620px;right:-300px;bottom:-440px}
-    .hero-inner{max-width:760px}.monogram{width:58px;height:58px;margin:0 auto 25px;border:1px solid #dba6b7;border-radius:50%;display:grid;place-items:center;color:var(--rose);font:italic 1.55rem "Playfair Display";background:#ffffff8a}
-    .eyebrow{font-size:.67rem;letter-spacing:.28em;text-transform:uppercase;color:var(--rose);font-weight:700}
-    h1,h2,h3,.serif{font-family:"Playfair Display",serif}
-    h1{font-size:clamp(3.6rem,10vw,7.4rem);font-weight:500;line-height:.98;letter-spacing:-.045em;color:#99516d;margin:22px 0}
-    h1 em{font-weight:500;color:#d38ba5}
-    .hero-copy{max-width:530px;margin:0 auto;color:#866a76;line-height:1.9;font-size:.98rem}
-    .date-line{margin:27px 0 30px;color:#a46d81;font-size:.73rem;letter-spacing:.2em;text-transform:uppercase}
-    .primary{border:0;border-radius:999px;padding:14px 24px;background:#ad607d;color:white;font-weight:600;font-size:.82rem;letter-spacing:.04em;box-shadow:0 12px 28px #ad607d2b;transition:.25s}
-    .primary:hover{transform:translateY(-3px);background:#934b68}
-    .scroll-hint{position:absolute;bottom:25px;left:50%;transform:translateX(-50%);font-size:.64rem;letter-spacing:.22em;text-transform:uppercase;color:#b17b90;white-space:nowrap}
-    .countdown-wrap{padding:32px 18px;background:#fff;border-bottom:1px solid #f4e4e9}
-    .countdown{display:flex;justify-content:center;gap:clamp(14px,4vw,45px);text-align:center}
-    .time{min-width:52px}.time strong{display:block;font:500 clamp(1.7rem,4vw,2.4rem) "Playfair Display";color:#a65775}.time span{font-size:.58rem;letter-spacing:.18em;text-transform:uppercase;color:#ad8493}
-    section{padding:88px 20px}.wrap{width:min(1050px,100%);margin:auto}
-    .section-head{text-align:center;margin-bottom:38px}.section-head h2{font-size:clamp(2.35rem,5vw,3.8rem);font-weight:500;color:#99516d;margin:12px 0}.section-head p{color:var(--muted);line-height:1.8;margin:0 auto;max-width:560px;font-size:.9rem}
-    .letter-section{background:#fff}
-    .envelope-area{display:grid;place-items:center;min-height:290px}
-    .envelope{width:min(390px,88vw);height:220px;position:relative;border:0;background:transparent;perspective:900px;filter:drop-shadow(0 18px 24px #9b5d7218)}
-    .env-back{position:absolute;inset:0;background:#e9b8c7;border-radius:9px}
-    .env-front{position:absolute;inset:0;background:linear-gradient(145deg,#f5d9e2,#e9b8c7);clip-path:polygon(0 0,50% 58%,100% 0,100% 100%,0 100%);border-radius:9px}
-    .env-flap{position:absolute;inset:0;background:#f8e4ea;clip-path:polygon(0 0,100% 0,50% 60%);transform-origin:top;transition:transform .85s cubic-bezier(.2,.7,.2,1);z-index:4;border-radius:9px}
-    .seal{position:absolute;z-index:5;left:50%;top:57%;transform:translate(-50%,-50%);width:42px;height:42px;border-radius:50%;background:#ad607d;color:#fff;display:grid;place-items:center;font:1.2rem "Playfair Display";box-shadow:0 3px 9px #8d4b652b;transition:.4s}
-    .env-note{position:absolute;z-index:2;left:8%;right:8%;top:10px;min-height:180px;padding:25px 22px;background:#fffaf9;border:1px solid #f0dbe2;border-radius:5px;text-align:center;transition:transform .9s .15s;display:flex;flex-direction:column;justify-content:center}
-    .env-note .tiny{font-size:.62rem;letter-spacing:.2em;text-transform:uppercase;color:#bd8096}.env-note strong{font:italic 1.55rem "Playfair Display";color:#a65775;margin:8px 0}
-    .envelope.open .env-flap{transform:rotateX(180deg);z-index:1}.envelope.open .env-note{transform:translateY(-125px);z-index:6}.envelope.open .seal{opacity:0;transform:translate(-50%,-50%) scale(.3)}
-    .tap-note{text-align:center;color:#ae8191;font-size:.76rem;margin-top:8px}
-    .letter-copy{max-width:730px;margin:22px auto 0;padding:clamp(25px,5vw,48px);border:1px solid var(--line);border-radius:20px;background:linear-gradient(145deg,#fffdfd,#fff5f7);line-height:2;text-align:center;display:none;box-shadow:0 16px 45px #9b5d720d}
-    .letter-copy.visible{display:block;animation:fadeUp .8s both}.letter-copy .big-quote{font:italic clamp(1.3rem,3vw,1.8rem)/1.55 "Playfair Display";color:#99516d}
-    .letter-copy p{color:#806774;font-size:.91rem}.signature{font:italic 1.2rem "Playfair Display";color:#b16d88;margin-top:20px}
-    .wishes{background:#fff7f9}
-    .wish-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}
-    .wish-card{padding:24px 23px 27px;border:1px solid #f0dce3;border-radius:17px;background:#fff;min-height:190px;position:relative;overflow:hidden;box-shadow:0 10px 30px #96536b0a}
-    .wish-card:after{content:"✿";position:absolute;right:14px;bottom:-13px;font-size:3.5rem;color:#f8e7ed}
-    .wish-from{font-size:.63rem;letter-spacing:.16em;text-transform:uppercase;color:#bd8096;font-weight:700}
-    .wish-card p{position:relative;z-index:1;color:#755b67;font-size:.86rem;line-height:1.85;margin:14px 0 0;white-space:pre-wrap}
-    .final{background:linear-gradient(145deg,#f8e1e8,#fff7f5);text-align:center}.final h2{font-size:clamp(2.7rem,7vw,5rem);font-weight:500;color:#99516d;margin:13px 0}.final p{max-width:570px;margin:0 auto 25px;color:#866a76;line-height:1.9;font-size:.9rem}
-    footer{text-align:center;padding:25px;color:#b17d91;font-size:.63rem;letter-spacing:.2em;text-transform:uppercase}
-    .music-pill{position:fixed;right:17px;bottom:17px;z-index:20;display:flex;align-items:center;gap:9px;padding:10px 14px;border:1px solid #efd6df;border-radius:999px;background:#fffdf8ed;color:#98516d;box-shadow:0 8px 24px #8e50631a;font-size:.72rem}
-    .music-pill button{border:0;background:transparent;color:inherit;padding:0;font-size:1rem}
-    .petal{position:fixed;top:-35px;z-index:30;pointer-events:none;color:#d98da8;animation:fall linear forwards;text-shadow:0 2px 8px #fff}
-    @keyframes fall{to{transform:translate3d(var(--drift),110vh,0) rotate(460deg);opacity:0}}
-    @keyframes fadeUp{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
-    @media(max-width:760px){section{padding:70px 17px}.wish-grid{grid-template-columns:1fr 1fr}}
-    @media(max-width:480px){.wish-grid{grid-template-columns:1fr}.wish-card{min-height:0}.form-row{grid-template-columns:1fr}.music-pill{right:10px;bottom:10px}}
-    @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
+    :root{--ink:#49343c;--muted:#8d737d;--rose:#bd7d91;--rose-dark:#985d72;--paper:#fffaf8;--line:#ead9dd}
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;color:var(--ink);font-family:Georgia,"Times New Roman",serif;background:radial-gradient(circle at 15% 10%,#fff 0,transparent 35%),linear-gradient(135deg,#f8edf0,#f5e5e9 55%,#fdf7f4);min-height:100vh}
+    body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.22;background-image:radial-gradient(#b98b99 .65px,transparent .65px);background-size:8px 8px}
+    .wrap{width:min(960px,92%);margin:auto;position:relative}
+    header{min-height:92vh;display:grid;place-items:center;text-align:center;padding:70px 0}
+    .eyebrow{letter-spacing:.28em;text-transform:uppercase;font:11px Arial,sans-serif;color:var(--rose-dark)}
+    h1{font-size:clamp(48px,9vw,92px);font-weight:400;line-height:.98;margin:22px 0 18px}
+    h1 em{color:var(--rose);font-weight:400}
+    .intro{font-size:18px;color:var(--muted);line-height:1.8;max-width:540px;margin:0 auto}
+    .date{margin-top:28px;letter-spacing:.2em;font:12px Arial,sans-serif;color:var(--rose-dark)}
+    .countdown{display:flex;justify-content:center;gap:12px;margin:35px 0 0;flex-wrap:wrap}
+    .count{border:1px solid #e6cfd6;background:#fff9faad;border-radius:14px;padding:13px 17px;min-width:76px}
+    .count strong{display:block;font-size:27px;font-weight:400}.count span{font:10px Arial,sans-serif;letter-spacing:.14em;color:var(--muted);text-transform:uppercase}
+    .scroll{margin-top:44px;color:var(--rose-dark);font:11px Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase}
+    section{padding:70px 0}
+    .section-head{text-align:center;margin-bottom:30px}
+    .section-head h2{font-size:clamp(32px,5vw,48px);font-weight:400;margin:12px 0}
+    .section-head p{font:14px Arial,sans-serif;color:var(--muted);line-height:1.7}
+    .letter-card{max-width:700px;margin:auto;background:#fffaf6d9;border:1px solid var(--line);border-radius:22px;padding:clamp(24px,6vw,54px);box-shadow:0 20px 60px #8b586012;text-align:center}
+    .seal{width:58px;height:58px;border-radius:50%;background:#f3dfe5;color:var(--rose-dark);display:grid;place-items:center;margin:0 auto 22px;font-size:25px}
+    .letter-card p{font-size:17px;line-height:1.95;color:#705963;white-space:pre-line}
+    button{border:0;border-radius:30px;padding:14px 24px;background:var(--rose);color:white;cursor:pointer;font:12px Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;transition:.2s}
+    button:hover{background:var(--rose-dark);transform:translateY(-2px)}
+    .letter-content{display:none}.letter-content.open{display:block}
+    .music{display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap}
+    .music small{font:12px Arial,sans-serif;color:var(--muted)}
+    audio{width:min(300px,100%);height:36px}
+    .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+    .wish{margin:0;background:#fffaf8;border:1px solid var(--line);border-radius:15px;padding:9px;box-shadow:0 10px 30px #8b586012}
+    .wish img{width:100%;height:auto;display:block;border-radius:9px}
+    .wish figcaption{text-align:center;padding:10px 4px 5px;font:11px Arial,sans-serif;letter-spacing:.12em;color:var(--muted)}
+    .empty{grid-column:1/-1;text-align:center;color:var(--muted);font:14px Arial,sans-serif;padding:35px;border:1px dashed #d8b9c3;border-radius:15px}
+    footer{text-align:center;padding:50px 0 70px;color:var(--muted);font-size:15px}
+    footer b{color:var(--rose-dark);font-weight:400}
+    .petal{position:fixed;top:-30px;z-index:5;pointer-events:none;animation:fall linear forwards;color:#c88da0;opacity:.7}
+    @keyframes fall{to{transform:translateY(110vh) rotate(360deg);opacity:0}}
+    @media(max-width:600px){header{min-height:88vh}.count{min-width:65px;padding:10px}.count strong{font-size:23px}section{padding:50px 0}}
   </style>
 </head>
 <body>
-  <header class="hero">
-    <div class="hero-inner">
-      <div class="monogram">A</div>
-      <div class="eyebrow">A little garden made with love</div>
-      <h1>Happy Birthday,<br><em>Alleysha.</em></h1>
-      <p class="hero-copy">Today, the world gets to celebrate the lovely soul who makes it a little brighter. A little page, a thousand wishes, and so much love — all for you.</p>
-      <div class="date-line">7 December 2026 · Your special day</div>
-      <button class="primary" onclick="document.querySelector('#letter').scrollIntoView({behavior:'smooth'})">Open your little surprise&nbsp; ♡</button>
+  <header class="wrap">
+    <div>
+      <div class="eyebrow">A little celebration for someone precious</div>
+      <h1>Happy Birthday,<br><em>Alle.</em></h1>
+      <p class="intro">To another beautiful year of you. May life be gentle, love find you everywhere, and your days be filled with reasons to smile.</p>
+      <div class="date">7 DECEMBER 2026 · WITH LOVE</div>
+      <div class="countdown" id="countdown" aria-label="Birthday countdown">
+        <div class="count"><strong id="days">--</strong><span>Days</span></div>
+        <div class="count"><strong id="hours">--</strong><span>Hours</span></div>
+        <div class="count"><strong id="minutes">--</strong><span>Minutes</span></div>
+        <div class="count"><strong id="seconds">--</strong><span>Seconds</span></div>
+      </div>
+      <div class="scroll">A page made just for you ♡</div>
     </div>
-    <div class="scroll-hint">Scroll slowly · there's love below</div>
   </header>
 
-  <div class="countdown-wrap">
-    <div class="countdown" aria-label="Countdown to Alleysha's birthday">
-      <div class="time"><strong id="days">--</strong><span>Days</span></div>
-      <div class="time"><strong id="hours">--</strong><span>Hours</span></div>
-      <div class="time"><strong id="minutes">--</strong><span>Minutes</span></div>
-      <div class="time"><strong id="seconds">--</strong><span>Seconds</span></div>
-    </div>
-  </div>
+  <main class="wrap">
+    <section id="letter">
+      <div class="section-head"><div class="eyebrow">A note from my heart</div><h2>For my favourite girl</h2><p>Some words are meant to be opened slowly.</p></div>
+      <div class="letter-card">
+        <div class="seal">♡</div>
+        <button id="openLetter" type="button">Open your letter</button>
+        <div class="letter-content" id="letterContent">
+          <p>Happy birthday, my love.
 
-  <main>
-    <section class="letter-section" id="letter">
-      <div class="wrap">
-        <div class="section-head"><div class="eyebrow">A note, sealed with love</div><h2>For the birthday girl</h2><p>There's a little something waiting inside. Tap the envelope to open it.</p></div>
-        <div class="envelope-area">
-          <button class="envelope" id="envelope" aria-label="Open birthday letter" aria-expanded="false">
-            <div class="env-back"></div>
-            <div class="env-note"><span class="tiny">To our dearest</span><strong>Alleysha</strong><span class="tiny">With all our love ♡</span></div>
-            <div class="env-front"></div><div class="env-flap"></div><div class="seal">A</div>
-          </button>
+I hope this new chapter brings you softer days, beautiful surprises, and all the happiness your heart deserves. Thank you for being you, for bringing so much warmth into my life, and for making ordinary days feel special.
+
+I love you, always. ♡</p>
+          <p>Forever yours,<br><b>Fabrine</b></p>
         </div>
-        <div class="tap-note" id="tapNote">Tap to open your letter ♡</div>
-        <article class="letter-copy" id="letterCopy">
-          <div class="big-quote">“May your life bloom as beautifully as the peonies you love.”</div>
-          <p>Happy birthday, Alleysha! Semoga di usia yang baru ini, hidup selalu punya cara untuk memelukmu dengan hal-hal baik. May you find courage for every new beginning, peace in every little moment, and happiness in places you never expected.</p>
-          <p>Terima kasih sudah menjadi seseorang yang begitu berarti bagi banyak orang. Jangan pernah lupa kalau kamu dicintai, dihargai, dan pantas mendapatkan semua hal indah yang dunia punya. Keep blooming, keep glowing, and never stop being you.</p>
-          <p>Here's to more laughter, beautiful memories, answered prayers, and a year that feels like coming home. We love you, always. ♡</p>
-          <div class="signature">With love, from all your favourite people</div>
-        </article>
       </div>
     </section>
 
-    <section class="wishes" id="wishes">
-      <div class="wrap">
-        <div class="section-head"><div class="eyebrow">A bouquet of wishes</div><h2>Words from your people</h2><p>Different voices, different memories, one thing in common — we're so lucky to have you.</p></div>
-        <div class="wish-grid" id="wishGrid"></div>
-
+    <section id="music">
+      <div class="section-head"><div class="eyebrow">A song for this moment</div><h2>Press play, sweetheart</h2></div>
+      <div class="music">
+        <audio controls preload="none">
+          <source src="assets/birthday-song.mp3" type="audio/mpeg">
+          Your browser does not support audio playback.
+        </audio>
+        <small>Place your chosen song at <b>assets/birthday-song.mp3</b></small>
       </div>
     </section>
 
-
-
-    <section class="final">
-      <div class="wrap">
-        <div class="eyebrow">And a thousand more tomorrows</div>
-        <h2>Keep blooming, lovely.</h2>
-        <p>May this new chapter be gentle with your heart, generous with its surprises, and full of moments that make you feel truly alive. You deserve a life as warm and beautiful as a garden in bloom.</p>
-        <button class="primary" onclick="celebrate()">Make a birthday wish&nbsp; ✨</button>
-      </div>
+    <section id="wishes">
+      <div class="section-head"><div class="eyebrow">Collected with love</div><h2>Words from your people</h2><p>Little notes, warm wishes, and love from everyone celebrating you.</p></div>
+      <div class="gallery" id="gallery"></div>
     </section>
   </main>
-  <footer>Made with ♡ · A little birthday garden for Alleysha</footer>
 
-  <div class="music-pill">
-    <button id="musicToggle" aria-label="Play or pause birthday music">▶</button>
-    <span id="musicLabel">A song for you</span>
-    <audio id="birthdayAudio" loop preload="none"><source src="assets/birthday-song.mp3" type="audio/mpeg"></audio>
-  </div>
+  <footer class="wrap">Made with all my love, for <b>Alle</b> ♡<br><small>7 December 2026</small></footer>
 
   <script>
-    // Birthday date is interpreted in Jakarta time (UTC+7).
-    const birthday = new Date("2026-12-07T00:00:00+07:00").getTime();
-    function updateCountdown(){
-      const now=Date.now(), diff=birthday-now;
-      if(diff<=0){
-        document.querySelector(".countdown").innerHTML='<div class="time" style="min-width:230px"><strong style="font-size:1.7rem">It’s your day!</strong><span>Happy Birthday, Alleysha ♡</span></div>';
-        return;
-      }
-      const values={days:Math.floor(diff/86400000),hours:Math.floor(diff%86400000/3600000),minutes:Math.floor(diff%3600000/60000),seconds:Math.floor(diff%60000/1000)};
-      Object.entries(values).forEach(([id,value])=>{const el=document.getElementById(id);if(el)el.textContent=String(value).padStart(2,"0")});
-    }
-    updateCountdown();setInterval(updateCountdown,1000);
-
-    const envelope=document.getElementById("envelope");
-    envelope.addEventListener("click",()=>{
-      const opened=envelope.classList.toggle("open");
-      envelope.setAttribute("aria-expanded",String(opened));
-      document.getElementById("letterCopy").classList.toggle("visible",opened);
-      document.getElementById("tapNote").textContent=opened?"A little love, just for you ♡":"Tap to open your letter ♡";
-      if(opened)document.getElementById("letterCopy").scrollIntoView({behavior:"smooth",block:"center"});
-    });
-
-    // Add/edit pre-written greetings here. New messages submitted through the form
-    // are sent to your Formspree endpoint (see README) and need moderation before display.
-    const wishes=[
-      {from:"Your best friend",message:"Happy birthday, pretty! Thank you for being my safe place and my favourite kind of chaos. I hope this year brings you endless happiness."},
-      {from:"Someone who loves you",message:"Semoga semua doa baik yang kamu simpan satu per satu menemukan jalannya. You deserve every beautiful thing life has to offer."},
-      {from:"Your favourite people",message:"More laughter, more adventures, and more unforgettable memories. We're always cheering for you!"},
-      {from:"A little reminder",message:"You are loved more than you know. I hope today reminds you of that, and every day after this too."},
-      {from:"Your partner in crime",message:"Keep shining, keep smiling, and let's make many more memories together. Happy birthday, lovely!"},
-      {from:"With warm hugs",message:"Wishing you gentle days, exciting surprises, good health, and dreams that slowly turn into reality."}
+    // Add or remove filenames here to match the PNGs you put in the assets folder.
+    const wishImages = [
+      "birthday-wishes-01.png",
+      "birthday-wishes-02.png",
+      "birthday-wishes-03.png",
+      "birthday-wishes-04.png",
+      "birthday-wishes-05.png",
+      "birthday-wishes-06.png",
+      "birthday-wishes-07.png",
+      "birthday-wishes-08.png",
+      "birthday-wishes-09.png",
+      "birthday-wishes-10.png",
+      "birthday-wishes-11.png",
+      "birthday-wishes-12.png",
+      "birthday-wishes-13.png",
+      "birthday-wishes-14.png",
+      "birthday-wishes-15.png",
+      "birthday-wishes-16.png",
+      "birthday-wishes-17.png",
+      "birthday-wishes-18.png",
+      "birthday-wishes-19.png",
+      "birthday-wishes-20.png"
     ];
-    const grid=document.getElementById("wishGrid");
-    function addWish(w){
-      const card=document.createElement("article");card.className="wish-card";
-      const who=document.createElement("div");who.className="wish-from";who.textContent=w.from;
-      const msg=document.createElement("p");msg.textContent=w.message;
-      card.append(who,msg);grid.append(card);
-    }
-    wishes.forEach(addWish);
 
-    const audio=document.getElementById("birthdayAudio"),toggle=document.getElementById("musicToggle"),musicLabel=document.getElementById("musicLabel");
-    toggle.addEventListener("click",async()=>{
-      if(audio.paused){
-        try{await audio.play();toggle.textContent="Ⅱ";musicLabel.textContent="Now playing";}
-        catch(e){musicLabel.textContent="Add birthday-song.mp3";}
-      }else{audio.pause();toggle.textContent="▶";musicLabel.textContent="A song for you";}
+    const gallery = document.getElementById("gallery");
+    let loaded = 0;
+    wishImages.forEach((file, index) => {
+      const figure = document.createElement("figure");
+      figure.className = "wish";
+      const img = document.createElement("img");
+      img.src = "assets/" + file;
+      img.alt = "Birthday wish " + (index + 1);
+      img.loading = "lazy";
+      img.onerror = () => { figure.remove(); loaded--; if (loaded === 0) showEmpty(); };
+      img.onload = () => { loaded++; const empty = gallery.querySelector(".empty"); if(empty) empty.remove(); };
+      const caption = document.createElement("figcaption");
+      caption.textContent = "A LITTLE WISH · " + String(index + 1).padStart(2, "0");
+      figure.append(img, caption);
+      gallery.appendChild(figure);
     });
-
-    function petals(count=22){
-      for(let i=0;i<count;i++){
-        const p=document.createElement("span");p.className="petal";p.textContent=["✿","❀","✧","♡"][Math.floor(Math.random()*4)];
-        p.style.left=Math.random()*100+"vw";p.style.setProperty("--drift",(Math.random()*180-90)+"px");
-        p.style.animationDuration=(5+Math.random()*6)+"s";p.style.fontSize=(12+Math.random()*19)+"px";
-        document.body.append(p);setTimeout(()=>p.remove(),11500);
+    function showEmpty() {
+      if (!gallery.querySelector(".wish") && !gallery.querySelector(".empty")) {
+        const note = document.createElement("div");
+        note.className = "empty";
+        note.textContent = "Your birthday wishes will appear here. Add PNG files to the assets folder and update the filenames in index.html.";
+        gallery.appendChild(note);
       }
     }
-    function celebrate(){petals(42)}
-    // Soft, occasional petals; no intrusive full-screen animation.
-    petals(12);setInterval(()=>petals(5),8500);
+    setTimeout(showEmpty, 1800);
+
+    document.getElementById("openLetter").addEventListener("click", function () {
+      document.getElementById("letterContent").classList.toggle("open");
+      this.textContent = document.getElementById("letterContent").classList.contains("open") ? "Close your letter" : "Open your letter";
+    });
+
+    // Birthday time is set to midnight in Jakarta (UTC+7), 7 December 2026.
+    const target = new Date("2026-12-07T00:00:00+07:00").getTime();
+    function updateCountdown() {
+      let diff = Math.max(0, target - Date.now());
+      const d = Math.floor(diff / 86400000); diff %= 86400000;
+      const h = Math.floor(diff / 3600000); diff %= 3600000;
+      const m = Math.floor(diff / 60000); const s = Math.floor((diff % 60000) / 1000);
+      document.getElementById("days").textContent = d;
+      document.getElementById("hours").textContent = h;
+      document.getElementById("minutes").textContent = m;
+      document.getElementById("seconds").textContent = s;
+    }
+    updateCountdown(); setInterval(updateCountdown, 1000);
+
+    setInterval(() => {
+      const petal = document.createElement("span");
+      petal.className = "petal"; petal.textContent = Math.random() > .5 ? "✿" : "♡";
+      petal.style.left = Math.random() * 100 + "vw";
+      petal.style.fontSize = (12 + Math.random() * 14) + "px";
+      petal.style.animationDuration = (8 + Math.random() * 7) + "s";
+      document.body.appendChild(petal);
+      setTimeout(() => petal.remove(), 16000);
+    }, 1100);
   </script>
 </body>
 </html>
